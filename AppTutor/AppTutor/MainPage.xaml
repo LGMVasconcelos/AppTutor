@@ -1,10 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="AppTutor.MainPage" Title="Inglês para Crianças">
+             x:Class="AppTutor.MainPage" Title="Inglês para Crianças" BackgroundColor="#e6e6e6">
 
     <StackLayout>
-        
+        <Image Source="logoapp.png" Margin="10, 5"/>
+        <Button Text="CORES" HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand" x:Name="btnCores" FontSize="Large" FontAttributes="Bold" BackgroundColor="#eed47f" TextColor="#c9b36b" Margin="30,5" CornerRadius="12" Clicked="btnCores_Clicked"/>
+        <Button Text="NÚMEROS" HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand" x:Name="btnNumeros" FontSize="Large" FontAttributes="Bold" BackgroundColor="#8cb0b0" TextColor="#668080" Margin="30,5" CornerRadius="12" Clicked="btnNumeros_Clicked"/>
+        <Button Text="FAMÍLIA" HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand" x:Name="btnFamilia" FontSize="Large" FontAttributes="Bold" BackgroundColor="#d8d8b2" TextColor="#99997f" Margin="30,5" CornerRadius="12" Clicked="btnFamilia_Clicked"/>
+        <Button Text="SAIR" HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand" x:Name="btnSair" FontSize="Large" FontAttributes="Bold" BackgroundColor="#bd374c" TextColor="White" Margin="30,5" CornerRadius="12" Clicked="btnSair_Clicked"/>
     </StackLayout>
 
 </ContentPage>

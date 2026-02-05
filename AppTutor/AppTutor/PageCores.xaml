@@ -1,12 +1,67 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="AppTutor.PageCores">
+             x:Class="AppTutor.PageCores" Title="CORES" BackgroundColor="#e6e6e6">
     <ContentPage.Content>
-        <StackLayout>
-            <Label Text="Welcome to Xamarin.Forms!"
-                VerticalOptions="CenterAndExpand" 
-                HorizontalOptions="CenterAndExpand" />
-        </StackLayout>
+        <ScrollView>
+            <StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_black.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Black" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Preto" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_brown.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Brown" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Marrom" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_dusty_yellow.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Dusty Yellow" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Bege" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_gray.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Gray" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Cinza" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_green.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Green" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Verde" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_mustard_yellow.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Mustard Yellow" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Amarelo Mostarda" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_red.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: Red" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Vermelho" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+                <StackLayout Orientation="Horizontal">
+                    <Image Source="color_white.png"/>
+                    <StackLayout>
+                        <Label Text="Inglês: White" VerticalOptions="EndAndExpand"/>
+                        <Label Text="Português: Branco" VerticalOptions="StartAndExpand"/>
+                    </StackLayout>
+                </StackLayout>
+            </StackLayout>
+        </ScrollView>
     </ContentPage.Content>
 </ContentPage>
