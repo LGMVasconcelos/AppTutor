@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppTutor.Android", "AppTutor\AppTutor.Android\AppTutor.Android.csproj", "{0607CAC2-9A78-4230-A755-F2541305FF36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppTutor", "AppTutor\AppTutor\AppTutor.csproj", "{D246ED4F-76B4-43CC-9050-F7096370F239}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0607CAC2-9A78-4230-A755-F2541305FF36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0607CAC2-9A78-4230-A755-F2541305FF36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0607CAC2-9A78-4230-A755-F2541305FF36}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{0607CAC2-9A78-4230-A755-F2541305FF36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0607CAC2-9A78-4230-A755-F2541305FF36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0607CAC2-9A78-4230-A755-F2541305FF36}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{D246ED4F-76B4-43CC-9050-F7096370F239}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D246ED4F-76B4-43CC-9050-F7096370F239}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D246ED4F-76B4-43CC-9050-F7096370F239}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{D246ED4F-76B4-43CC-9050-F7096370F239}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D246ED4F-76B4-43CC-9050-F7096370F239}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D246ED4F-76B4-43CC-9050-F7096370F239}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B35CCB66-92CD-464E-AF14-28DDE9EB785E}
+	EndGlobalSection
+EndGlobal
